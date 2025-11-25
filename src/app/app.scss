@@ -5,10 +5,25 @@ nav a.active { font-weight: 700; }
 /* style the nav links to be more polished */
 nav a { color: white; text-decoration: none; margin: 0 8px; }
 nav a:hover { text-decoration: underline; }
+mat-toolbar mat-toolbar-row { padding: 0 16px; }
+nav.top-links a { color: white; margin: 0 6px; }
+nav.top-links mat-icon { margin-right: 6px; }
 
 /* toolbar icon color */
 mat-toolbar { color: #fff; }
 
 /* Welcome card tweaks */
 mat-card.welcome-card { background: linear-gradient(180deg, rgba(255,255,255,1), rgba(250,250,250,1)); }
+
+/* Sticky toolbar and highlighted links */
+mat-toolbar { position: sticky; top: 0; z-index: 1000; }
+nav.top-links a { position: relative; padding: 8px 10px; border-radius: 6px; }
+nav.top-links a:hover { background: rgba(255,255,255,0.08); }
+nav.top-links a.active::after { content: ''; position: absolute; bottom: -8px; left: 10%; right: 10%; height: 3px; background: rgba(255,255,255,0.9); border-radius: 3px; }
+
+/* Responsive toolbar nav wrap */
+@media (max-width: 600px) {
+	mat-toolbar mat-toolbar-row { display: flex; flex-direction: column; gap: 8px; }
+	nav.top-links { display: flex; flex-wrap: wrap; gap: 6px; }
+}
 

@@ -1,4 +1,38 @@
-# Ekhdem
+# votrenomprenomDSI2-
+
+Ce projet Angular contient trois composants principaux (Connexion, Inscription, Accueil) et utilise Angular Material.
+
+## Scripts utiles
+- Lancer l'application en mode développement:
+```
+npm start
+```
+- Lancer les tests:
+```
+npm test
+```
+
+## Routes
+- /acceuil  (Accueil)
+- /connexion  (Connexion)
+- /inscrip  (Inscription)
+
+## Git
+Initialiser un dépôt local (si non fait):
+```
+git init
+git add .
+git commit -m "Initial commit"
+```
+Lier le dépôt local à un dépôt distant et pousser (remplacez `<REMOTE_URL>`):
+```
+git remote add origin <REMOTE_URL>
+git push -u origin master
+```
+
+## Remarques
+- Les composants sont `standalone` et utilisent Angular Router et Angular Material (Toolbar, Buttons, Tabs, GridList, Table, Forms).
+- Modifiez `styles.scss` pour adapter le thème selon vos besoins.
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.2.
 

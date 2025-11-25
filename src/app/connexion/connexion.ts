@@ -9,7 +9,7 @@ import { MaterialsModule } from '../materials.module';
   selector: 'app-connexion',
   imports: [CommonModule, MaterialsModule],
   templateUrl: './connexion.html',
-  styleUrl: './connexion.scss',
+  styleUrls: ['./connexion.scss'],
 })
 export class Connexion {
   form: FormGroup;

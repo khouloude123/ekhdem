@@ -1,91 +1,10 @@
-<mat-toolbar color="primary">
-	<span>Ekhdem – Tableau de bord</span>
-	<span class="spacer"></span>
-	<button mat-icon-button aria-label="User menu">
-		<mat-icon>account_circle</mat-icon>
-	</button>
-	<button mat-button color="accent" (click)="logout()">Déconnexion</button>
-</mat-toolbar>
-
-<div class="dashboard">
-	<div class="stats-row">
-		<mat-card class="stat">
-			<mat-card-title>Demandes</mat-card-title>
-			<mat-card-content>
-				<div class="stat-value">{{ stats.requests }}</div>
-				<div class="stat-sub">Nouvelles demandes cette semaine</div>
-			</mat-card-content>
-		</mat-card>
-
-		<mat-card class="stat">
-			<mat-card-title>Utilisateurs</mat-card-title>
-			<mat-card-content>
-				<div class="stat-value">{{ stats.users }}</div>
-				<div class="stat-sub">Utilisateurs actifs</div>
-			</mat-card-content>
-		</mat-card>
-
-		<mat-card class="stat">
-			<mat-card-title>Projets</mat-card-title>
-			<mat-card-content>
-				<div class="stat-value">{{ stats.projects }}</div>
-				<div class="stat-sub">Projets en cours</div>
-			</mat-card-content>
-		</mat-card>
-	</div>
-
-	<mat-card>
-		<mat-card-title>Activités récentes</mat-card-title>
+<div class="container">
+	<mat-card class="welcome-card">
+		<mat-card-title>
+			Bienvenue sur project
+		</mat-card-title>
 		<mat-card-content>
-			<mat-tab-group>
-				<mat-tab label="Aperçu">
-					<p>Résumé et activités.</p>
-					<mat-grid-list cols="3" rowHeight="100px" gutterSize="12px">
-						<mat-grid-tile *ngFor="let x of [1,2,3]">
-							<mat-card class="tile">
-								<h3>Projet {{ x }}</h3>
-								<p>Progression: {{ x * 20 }}%</p>
-							</mat-card>
-						</mat-grid-tile>
-					</mat-grid-list>
-				</mat-tab>
-				<mat-tab label="Détails">
-					<p>Tableau de données:</p>
-					<table mat-table [dataSource]="dataSource" class="mat-elevation-z8 full-width">
-						<ng-container matColumnDef="position">
-							<th mat-header-cell *matHeaderCellDef>#</th>
-							<td mat-cell *matCellDef="let element">{{element.position}}</td>
-						</ng-container>
-
-						<ng-container matColumnDef="name">
-							<th mat-header-cell *matHeaderCellDef>Nom</th>
-							<td mat-cell *matCellDef="let element">{{element.name}}</td>
-						</ng-container>
-
-						<ng-container matColumnDef="weight">
-							<th mat-header-cell *matHeaderCellDef>Poids</th>
-							<td mat-cell *matCellDef="let element">{{element.weight}}</td>
-						</ng-container>
-
-						<ng-container matColumnDef="symbol">
-							<th mat-header-cell *matHeaderCellDef>Symbole</th>
-							<td mat-cell *matCellDef="let element">{{element.symbol}}</td>
-						</ng-container>
-
-						<tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
-						<tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
-					</table>
-				</mat-tab>
-				<mat-tab label="Tâches">
-					<mat-list>
-						<mat-list-item *ngFor="let t of tasks">
-							<mat-icon matListIcon>task</mat-icon>
-							<div matLine>{{ t.title }}</div>
-							<small matLine class="muted">À faire: {{ t.due | date:'shortDate' }}</small>
-						</mat-list-item>
-					</mat-list>
-				</mat-tab>
-			</mat-tab-group>
+			<p>Application de gestion simple — utilisez le menu pour naviguer.</p>
 		</mat-card-content>
 	</mat-card>
 </div>

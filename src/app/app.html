@@ -1,14 +1,26 @@
 <mat-toolbar color="primary">
-	<span>{{title()}}</span>
-	<span class="spacer"></span>
-	<nav>
-		<a mat-button routerLink="/acceuil" routerLinkActive="active">Accueil</a>
-		<a mat-button routerLink="/connexion" routerLinkActive="active">Connexion</a>
-		<a mat-button routerLink="/inscrip" routerLinkActive="active">Inscription</a>
-	</nav>
-	<button mat-icon-button (click)="logout()" aria-label="Déconnexion">
-		<mat-icon>logout</mat-icon>
-	</button>
+	<mat-toolbar-row>
+		<span>{{title()}}</span>
+		<span class="spacer"></span>
+		<nav class="top-links" role="navigation">
+			<a mat-button routerLink="/acceuil" routerLinkActive="active">
+				<mat-icon>home</mat-icon>
+				Accueil
+			</a>
+			<a mat-button routerLink="/connexion" routerLinkActive="active">
+				<mat-icon>login</mat-icon>
+				Connexion
+			</a>
+			<a mat-button routerLink="/inscrip" routerLinkActive="active">
+				<mat-icon>person_add</mat-icon>
+				Inscription
+			</a>
+		</nav>
+		<button mat-button color="accent" (click)="logout()">
+			<mat-icon>logout</mat-icon>
+			Déconnexion
+		</button>
+	</mat-toolbar-row>
 </mat-toolbar>
 
 <div style="padding: 16px;">

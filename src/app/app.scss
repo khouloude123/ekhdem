@@ -27,3 +27,19 @@ nav.top-links a.active::after { content: ''; position: absolute; bottom: -8px; l
 	nav.top-links { display: flex; flex-wrap: wrap; gap: 6px; }
 }
 
+/* Make the toolbar lighter while keeping icons and text readable */
+.mat-toolbar.mat-primary {
+	background: linear-gradient(180deg, #f1f6ff 0%, #f7fbff 100%) !important;
+	color: rgba(0,0,0,0.87) !important;
+}
+
+.mat-toolbar.mat-primary .mat-icon, .mat-toolbar.mat-primary button, .mat-toolbar.mat-primary a {
+	color: rgba(0,0,0,0.84) !important;
+}
+
+/* Make active link marker more visible on light toolbar */
+nav.top-links a.active::after { background: rgba(63,81,181,1); }
+
+/* Reduce hover contrast for light toolbar */
+nav.top-links a:hover { background: rgba(0,0,0,0.06); }
+

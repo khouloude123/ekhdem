@@ -7,7 +7,7 @@ import { MaterialsModule } from './materials.module';
   selector: 'app-root',
   imports: [RouterOutlet, RouterLink, RouterLinkActive, MaterialsModule],
   templateUrl: './app.html',
-  styleUrl: './app.scss'
+  styleUrls: ['./app.scss']
 })
 export class App {
   protected readonly title = signal('ekhdem');

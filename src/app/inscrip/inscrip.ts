@@ -9,7 +9,7 @@ import { MaterialsModule } from '../materials.module';
   selector: 'app-inscrip',
   imports: [CommonModule, MaterialsModule],
   templateUrl: './inscrip.html',
-  styleUrl: './inscrip.scss',
+  styleUrls: ['./inscrip.scss'],
 })
 export class Inscrip {
   form: FormGroup;

@@ -2,12 +2,12 @@
 	display: block;
 }
 
-.container { padding: 16px; max-width: 1000px; margin: 20px auto; min-height: calc(100vh - 64px); display: flex; align-items: center; justify-content: center; }
+.container { padding: 16px; max-width: 1000px; margin: 20px auto; min-height: calc(100vh - 64px); display: flex; align-items: center; justify-content: center; background: linear-gradient(180deg, #fefefe 0%, #f7fbff 100%); border-radius: 12px; }
 
-.welcome-card { padding: 24px; width: 100%; max-width: 760px; border-radius: 8px; box-shadow: 0 6px 18px rgba(0,0,0,0.12); text-align: center; transition: transform 200ms ease, box-shadow 200ms ease; }
+.welcome-card { padding: 24px; width: 100%; max-width: 760px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); background: #ffffff; text-align: center; transition: transform 200ms ease, box-shadow 200ms ease; }
 .welcome-card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(0,0,0,0.18); }
-.welcome-card mat-card-title { font-size: 1.6rem; font-weight: 600; margin-bottom: 8px; }
-.welcome-card mat-card-content p { color: rgba(0,0,0,0.72); font-size: 1rem; }
+.welcome-card mat-card-title { font-size: 1.6rem; font-weight: 600; margin-bottom: 8px; color: rgba(0,0,0,0.87); }
+.welcome-card mat-card-content p { color: rgba(0,0,0,0.60); font-size: 1rem; }
 
 /* Keep the toolbar sticky at top for better navigation */
 mat-toolbar { position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 6px rgba(0,0,0,0.12); }
@@ -16,5 +16,12 @@ mat-toolbar { position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 6px rgb
 
 @media (max-width: 600px) {
 	.welcome-card { padding: 16px; max-width: calc(100% - 32px); }
+}
+
+/* Logout button inside the card */
+.logout-btn { float: right; margin-top: -6px; }
+
+@media (max-width: 600px) {
+	.logout-btn { float: none; display: block; margin: 8px auto 0 auto; }
 }
 

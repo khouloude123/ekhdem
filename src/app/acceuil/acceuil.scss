@@ -1,19 +1,20 @@
-(:host) {
+:host {
 	display: block;
 }
 
-.dashboard { padding: 16px; max-width: 1200px; margin: 16px auto; }
+.container { padding: 16px; max-width: 1000px; margin: 20px auto; min-height: calc(100vh - 64px); display: flex; align-items: center; justify-content: center; }
 
-.stats-row { display: flex; gap: 16px; margin-bottom: 16px; }
+.welcome-card { padding: 24px; width: 100%; max-width: 760px; border-radius: 8px; box-shadow: 0 6px 18px rgba(0,0,0,0.12); text-align: center; transition: transform 200ms ease, box-shadow 200ms ease; }
+.welcome-card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(0,0,0,0.18); }
+.welcome-card mat-card-title { font-size: 1.6rem; font-weight: 600; margin-bottom: 8px; }
+.welcome-card mat-card-content p { color: rgba(0,0,0,0.72); font-size: 1rem; }
 
-.stat { flex: 1; padding: 12px; }
-.stat .stat-value { font-size: 28px; font-weight: 700; }
-.stat .stat-sub { color: rgba(0,0,0,0.6); }
-
-.tile { padding: 12px; height: 100%; display: flex; flex-direction: column; justify-content: center; }
-
-.full-width { width: 100%; }
-.muted { color: rgba(0,0,0,0.6); }
+/* Keep the toolbar sticky at top for better navigation */
+mat-toolbar { position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 6px rgba(0,0,0,0.12); }
 
 .spacer { flex: 1 1 auto; }
+
+@media (max-width: 600px) {
+	.welcome-card { padding: 16px; max-width: calc(100% - 32px); }
+}
 

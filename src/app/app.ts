@@ -3,6 +3,7 @@ import { Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/rou
 import { MaterialsModule } from './materials.module';
 
 @Component({
+  standalone: true,
   selector: 'app-root',
   imports: [RouterOutlet, RouterLink, RouterLinkActive, MaterialsModule],
   templateUrl: './app.html',
